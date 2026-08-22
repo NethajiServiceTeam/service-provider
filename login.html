@@ -1,0 +1,54 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+
+<body>
+
+    <center>
+        <h1>WELCOME <br>NST_ItsForYouAndMe</h1>
+        <h2>Login</h2>
+
+        <form onsubmit="return validateCaptcha()">
+
+            <label><h3>Username:</label>
+            <input type="text" name="username" placeholder="Enter username" required>
+            <br><br></h3>
+
+            <label><h3>Password:</label>
+            <input type="password" name="password" placeholder="Enter password" required>
+            <br><br></h3>
+
+            <label>
+                <input type="checkbox" id="robotCheck">
+                I'm not a robot
+            </label>
+            <br><br>
+
+            <input type="submit" value="Login">
+        </form>
+
+        <p>
+            Don't have an account?
+            <a href="register.html">Register</a>
+        </p>
+    </center>
+
+    <script>
+        function validateCaptcha() {
+            let checkbox = document.getElementById("robotCheck");
+
+            if (!checkbox.checked) {
+                alert("Please confirm that you are not a robot.");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+
+</body>
+</html>
